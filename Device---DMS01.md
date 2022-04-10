@@ -10,7 +10,6 @@ did something really weird - MCU was sent fade 0x13, but faded DOWN first, then 
 
 ### Original report:
 
-```
 It works great that way on my dimmer.
 
 But I encountered another problem, when turn on the dimmer using the physical button (touch) or via MQTT it activates at the highest power, and when it is downgraded it jumps to the last dimming position and continues to dim from there.
@@ -21,7 +20,6 @@ The dimmer knows what the brightness intensity was the last time it was turned o
 
 I'm not sure which behavior is better.
 Since in the old version there is also a problem with the light brightness, it seems to me that full brightness is better than minimal brightness.
-```
 
 <details><summary>Attached a log</summary>
 ## PS I changed identifying information in log (IP addresses, network names, and MAC address)
