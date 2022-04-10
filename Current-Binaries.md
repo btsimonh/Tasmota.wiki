@@ -1,16 +1,24 @@
 # Current testing version:
 
-Program Version	11.0.0.5(lite)
+Program Version	11.0.0.5(tasmota)
 
-Build Date & Time	2022-04-09T07:56:39 (-lite and full will differ by a few minutes)
+Build Date & Time	2022-04-10T11:15:18
 
 Core/SDK Version	2_7_4_9/2.2.2-dev(38a443e)
 
-[tasmota-lite.bin.gz](https://github.com/btsimonh/Tasmota/files/8458639/tasmota-lite.bin.gz)
+(lite and full version compilation times will normally be within a few minutes).
 
-[tasmota.bin.gz](https://github.com/btsimonh/Tasmota/files/8458640/tasmota.bin.gz)
+[tasmota-lite.bin.gz](https://github.com/btsimonh/Tasmota/files/8458746/tasmota-lite.bin.gz)
+
+[tasmota.bin.gz](https://github.com/btsimonh/Tasmota/files/8458747/tasmota.bin.gz)
 
 ## Updates (see the [commits](https://github.com/btsimonh/Tasmota/commits/TuyaUpdate) for full details):
+
+### recent
+
+2022-04-10 - increase character timeout.  Disable 55AA mid message reset of low level protocol.
+
+### main major changes over tas 11
 
 The major changes are:
 
