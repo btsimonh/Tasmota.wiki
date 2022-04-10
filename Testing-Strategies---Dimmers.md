@@ -90,6 +90,26 @@ If all seems to be ok, add a note in your/the device page in the wiki (see boot 
 
 </details>
 
+### Physical switches
+
+<details><summary>buttons operation.</summary>
+
+Check the basic operation.
+
+Toggling the light from button should work.
+
+using up and down should work.
+
+Note: TAS webui will NOT refresh the dim level without a page refresh.
+
+Try combining physical control with webconsole/webui control (e.g. turn it off via the switch, and back on using TAS).
+
+If you encounter any strange behaviour, try to repeat it, and add an additional folding log your/the device page in the wiki (see boot log entry above).
+
+If all seems to be ok, add a note in your/the device page in the wiki (see boot log entry above).
+
+</details>
+
 ### Web Console commands
 
 <details><summary>web console operation.</summary>
