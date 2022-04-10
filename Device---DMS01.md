@@ -8,6 +8,10 @@ sends a LOT of dim values during fades.  Fade duration ~1s.
 
 did something really weird - MCU was sent fade 0x13, but faded DOWN first, then jumped to 0x13?
 
+At least one log line lost.
+
+character timeout noted - we need to make it longer, maybe ~500ms to cope with TAS being away from the 50ms loop that long.
+
 ### Original report:
 
 It works great that way on my dimmer.
