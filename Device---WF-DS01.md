@@ -48,3 +48,20 @@ a "power on" command will automatically reverted by a power off (reason unknown)
 14:53:02.076 MQT: stat/Dimmer2/POWER = OFF`
 
 Not sure why my line feeds are disappearing....
+
+
+Update:
+Did a reset 6
+Applied the template
+Backlog Ledtable 0; TuyaMCU 21,2
+Backlog IPAddress1 192.168.0.xx; IPAddress2 192.168.0.xx; IPAddress3 255.255.255.0; IPAddress4 8.8.8.8; Restart 1
+
+setting dimmer (while off) now results in an immediate power on (as expected) and quick testing shows everything works as expected
+
+so20 1 ; so54 1
+
+setting dimmer (while off) only sets the dimmer (as expected)
+power on now seems to work
+
+Next to test: the dimming value as it is not consistently recording the correct dimming value
+
