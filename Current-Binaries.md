@@ -1,4 +1,4 @@
-# Current testing verison:
+# Current testing version:
 
 Program Version	11.0.0.5(lite)
 
