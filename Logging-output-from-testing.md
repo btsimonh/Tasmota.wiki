@@ -25,6 +25,13 @@ For most commands, the response command is the same number.  A notable exception
 
 Most MCUs should respond with a message starting with `55AA03`, however older MCUs may respond with other values in the third byte, so we now ignore it.
 
+`TYA: Protocol timeout state 4 -> 5` - specifically this is ok, the command we're waiting for is optional
+
+`TYA: Protocol timeout state x -> y` - other than 4 to 5, this is bad....
+
+
+
+
 ### Low level protocol errors:
 
 `00:00:00.132 TYA: E55 0xFF` - I do see this at startup sometimes.  It means that TAS was waiting for a 55, but got FF.
