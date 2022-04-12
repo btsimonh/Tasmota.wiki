@@ -7,6 +7,8 @@ The way I get logs from my device is using Node-Red, subscribe `to stat/yourdevn
 
 Generally, it's not too hard to see what caused actions from logs, but it may be useful when explaing an issue to mark up the log with your exact actions.
 
+If you can't use MQTT or syslog logs to get complete logs, then 'WebRefresh 1000' may help in getting more of the logs in the web console.
+
 ## Tuya logs - a brief explanation
 
 In the below example log:
