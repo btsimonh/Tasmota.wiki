@@ -1,20 +1,23 @@
 # Current testing version:
 
-Program Version	11.0.0.5(tasmota)
+Program Version	11.0.0.5(lite)
 
-Build Date & Time	2022-04-10T11:15:18
+Build Date & Time	2022-04-12T08:36:13
 
 Core/SDK Version	2_7_4_9/2.2.2-dev(38a443e)
 
 (lite and full version compilation times will normally be within a few minutes).
 
-[tasmota-lite.bin.gz](https://github.com/btsimonh/Tasmota/files/8458746/tasmota-lite.bin.gz)
+[tasmota.bin.gz](https://github.com/btsimonh/Tasmota/files/8470629/tasmota.bin.gz)
 
-[tasmota.bin.gz](https://github.com/btsimonh/Tasmota/files/8458747/tasmota.bin.gz)
+[tasmota-lite.bin.gz](https://github.com/btsimonh/Tasmota/files/8470630/tasmota-lite.bin.gz)
+
 
 ## Updates (see the [commits](https://github.com/btsimonh/Tasmota/commits/TuyaUpdate) for full details):
 
 ### recent
+
+2022-04-12 - set 'last_source' in ExecuteCommand() in support_command.ino - use this is TuyaSetChannels to disable set of dimmer values if the command CAME FROM THE MCU.  This is likely to help a lot with manual panel operation, and also with MCUs which report all fading values.
 
 2022-04-10 - increase character timeout.  Disable 55AA mid message reset of low level protocol.
 
