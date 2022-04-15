@@ -37,10 +37,12 @@ TuyaDimDelay - set the delay since the last dim rxed from tuya before a dim comm
 
 #### WF-DS01
 
-Possibly the template having a button causes the issue of conflict between RXed tuya messages and the Button controlling the device?
+Possibly the template having a button causes the issue of conflict between RXed tuya messages and the Button controlling the device? - needs further investigation.
 
 #### DMS01
 
-turning on from TAS or button goes to full intensity?  Prior versions restored intensity correctly?
+turning on from TAS or button goes to full intensity?  Prior versions restored intensity correctly? - this may have now been addressed, needs re-test.
 
+#### Athom EU Dimmer (SD01-EU-TAS)
 
+Original issue of MCU becoming unresponsive resolved.  Appears to work well now.
