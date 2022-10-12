@@ -7,6 +7,9 @@ On top of lastest dev (2022/10/12)
 [tasmota-lite.bin.gz](https://github.com/btsimonh/Tasmota/files/9768541/tasmota-lite.bin.gz)
 
 
+=======================================
+
+Older tested version
 
 Program Version	11.0.0.5(lite)
 
