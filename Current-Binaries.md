@@ -1,5 +1,11 @@
 # Current testing version:
 
+On lastest dev (2022//10/12)
+[tasmota.bin.gz](https://github.com/btsimonh/Tasmota/files/9768418/tasmota.bin.gz)
+
+
+
+
 Program Version	11.0.0.5(lite)
 
 Build Date & Time	2022-04-15T08:03:21
