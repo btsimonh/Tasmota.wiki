@@ -2,9 +2,10 @@
 
 On top of lastest dev (2022/10/12)
 
-[tasmota.bin.gz](https://github.com/btsimonh/Tasmota/files/9768418/tasmota.bin.gz)
+2022-10-13 07:29:
+[tasmota-lite.bin.gz](https://github.com/btsimonh/Tasmota/files/9771417/tasmota-lite.bin.gz)
 
-[tasmota-lite.bin.gz](https://github.com/btsimonh/Tasmota/files/9768541/tasmota-lite.bin.gz)
+[tasmota.bin.gz](https://github.com/btsimonh/Tasmota/files/9771444/tasmota.bin.gz)
 
 
 =======================================
